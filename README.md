@@ -97,7 +97,8 @@ httpd.serve_forever()
 ```
 
 ## OUTPUT:
-<img width="2688" height="1512" alt="FWAD exp 1" src="https://github.com/user-attachments/assets/2165e7a2-7655-4101-9205-724460a411a1" />
+<img width="2688" height="1512" alt="FWDA exp1" src="https://github.com/user-attachments/assets/9f031811-4147-419e-b939-0fd228d91e4d" />
+
 
 
 ## RESULT:
